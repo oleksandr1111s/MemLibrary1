@@ -12,7 +12,7 @@ public class HelloApplication extends Application {
     public void start(Stage stage) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("hello-view.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 800, 650);
-        stage.setTitle("Бібліотека мемчиків");
+        stage.setTitle("Бібліотека мемів");
         stage.setScene(scene);
         stage.show();
     }
@@ -21,5 +21,4 @@ public class HelloApplication extends Application {
             Application.launch(HelloApplication.class, args);
         }
     }
-
 }
